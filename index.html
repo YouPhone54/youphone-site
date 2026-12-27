@@ -50,7 +50,7 @@
 
   .yp-nav-btn{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--ink);background:var(--bg-soft);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;}
   .yp-hero-img{background-image:url('/comptoir-accueil.jpg');background-size:cover;background-position:50% 50%;}
-  .yp-wm{position:absolute;z-index:-1;pointer-events:none;font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:-0.02em;font-size:20px;line-height:2.6;white-space:pre;opacity:0.06;color:#000000;transform:rotate(-14deg);}
+  .yp-wm{position:absolute;z-index:0;pointer-events:none;font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:-0.02em;font-size:20px;line-height:2.6;white-space:pre;opacity:0.06;color:#000000;transform:rotate(-14deg);}
   .yp-wm.yp-wm-light{opacity:0.1;color:#FFFFFF;}
 
   /* Hamburger menu (checkbox-hack, no JS) */
@@ -145,7 +145,7 @@ YP   YP   YP   YP   YP   YP   YP   YP   YP
 YP   YP   YP   YP   YP   YP   YP   YP   YP
 YP   YP   YP   YP   YP   YP   YP   YP   YP
 YP   YP   YP   YP   YP   YP   YP   YP   YP</div>
-    <div class="yp-hero-text">
+    <div class="yp-hero-text" style="position: relative; z-index: 1;">
       <div style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 20px;">Réparation &amp; vente de smartphones — Nancy</div>
       <h1 class="yp-h yp-h1" style="font-size: 54px; line-height: 1.1; margin: 0; max-width: 13ch;">Votre smartphone, entre de bonnes mains.</h1>
       <p style="margin-top: 24px; font-size: 17px; line-height: 1.65; color: var(--ink-soft); max-width: 42ch;">Réparation, diagnostic et vente de smartphones. Un service professionnel, rapide et transparent.</p>
@@ -154,7 +154,7 @@ YP   YP   YP   YP   YP   YP   YP   YP   YP</div>
         <a href="#contact" class="btn-secondary"><span>Nous contacter</span></a>
       </div>
     </div>
-    <div class="yp-hero-img" style="width: 100%; aspect-ratio: 1600 / 1066; border-radius: 4px; display: block;"></div>
+    <div class="yp-hero-img" style="width: 100%; aspect-ratio: 1600 / 1066; border-radius: 4px; display: block; position: relative; z-index: 1;"></div>
   </div>
 
   <!-- Preuve sociale -->
@@ -308,10 +308,10 @@ YP   YP   YP   YP   YP   YP   YP   YP   YP
 YP   YP   YP   YP   YP   YP   YP   YP   YP
 YP   YP   YP   YP   YP   YP   YP   YP   YP
 YP   YP   YP   YP   YP   YP   YP   YP   YP</div>
-      <div style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-bottom: 16px;">À propos</div>
-      <h2 class="yp-h" style="font-size: 30px; margin: 0; color: #FFFFFF;">Pourquoi choisir YouPhone</h2>
+      <div style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-bottom: 16px; position: relative; z-index: 1;">À propos</div>
+      <h2 class="yp-h" style="font-size: 30px; margin: 0; color: #FFFFFF; position: relative; z-index: 1;">Pourquoi choisir YouPhone</h2>
 
-      <div class="yp-apropos-features" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 40px; margin-top: 36px;">
+      <div class="yp-apropos-features" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 40px; margin-top: 36px; position: relative; z-index: 1;">
         <div>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
           <h3 class="yp-b" style="font-size: 16px; font-weight: 600; margin: 14px 0 0; color: #FFFFFF;">Expertise technique</h3>
