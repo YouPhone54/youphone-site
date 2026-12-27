@@ -197,5 +197,41 @@
 
 </div>
 
+
+<div id="yp-cookie-banner" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#FFFFFF;border-top:1px solid #E5E5E5;padding:18px 20px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,0.08);font-family:'IBM Plex Sans',sans-serif;display:none;">
+  <div style="max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between;">
+    <p style="margin:0;font-size:13.5px;line-height:1.55;color:#000000;flex:1;min-width:220px;">Nous utilisons des cookies pour mesurer l'audience du site et, si vous l'acceptez, pour la publicité. <a href="/confidentialite/" style="color:#777777;text-decoration:underline;">En savoir plus</a>.</p>
+    <div style="display:flex;gap:10px;flex-shrink:0;flex-wrap:wrap;">
+      <button id="yp-cookie-refuse" type="button" style="background:#FFFFFF;color:#000000;border:1.5px solid #000000;border-radius:16px;padding:10px 18px;font-size:14px;font-weight:600;font-family:'IBM Plex Sans',sans-serif;cursor:pointer;">Refuser</button>
+      <button id="yp-cookie-accept" type="button" style="background:#22780F;color:#FFFFFF;border:none;border-radius:16px;padding:10px 18px;font-size:14px;font-weight:600;font-family:'IBM Plex Sans',sans-serif;cursor:pointer;">Accepter</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY = 'yp_cookie_consent';
+  function getConsent(){ try { return localStorage.getItem(KEY); } catch(e){ return null; } }
+  function setConsent(v){ try { localStorage.setItem(KEY, v); } catch(e){} }
+  var banner = document.getElementById('yp-cookie-banner');
+  if (!banner) return;
+  var consent = getConsent();
+  function fireTrackers(){ if (window.ypLoadTrackers) { try { window.ypLoadTrackers(); } catch(e){} } }
+  if (!consent) {
+    banner.style.display = 'block';
+  } else if (consent === 'accepted') {
+    window.addEventListener('load', fireTrackers);
+  }
+  document.getElementById('yp-cookie-accept').addEventListener('click', function(){
+    setConsent('accepted');
+    banner.style.display = 'none';
+    fireTrackers();
+  });
+  document.getElementById('yp-cookie-refuse').addEventListener('click', function(){
+    setConsent('refused');
+    banner.style.display = 'none';
+  });
+})();
+</script>
+
 </body>
 </html>
